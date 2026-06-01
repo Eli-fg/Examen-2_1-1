@@ -1,0 +1,56 @@
+table{
+    width: 1000px;
+    background-color: rgb(87, 87, 245);
+    border: 1px solid black;
+    margin: 50px;
+    border-spacing: 0;
+    height: 70px;
+    font-size: large;
+}
+
+td{
+    text-align: center;
+    border-right: 1px solid black;
+    padding : 10px;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+.claro{
+    background-color: rgb(190, 227, 248);
+}
+
+section{
+    margin: 50px;
+    background-color: rgb(87, 87, 245);
+    width: 500px;
+    border: 10px solid blue;
+    padding: 25px;
+    border-radius: 30px;
+    position: relative;
+    border-width: 10px;
+    border style solid;
+    height: 150px;
+   
+}
+
+label{
+    color: navy;
+    font-size: large;
+}
+input{
+    margin : 15px;
+    width: 250px;
+    
+}
+
+button{
+    width: 150px;
+    height: 130px;
+    position:absolute;
+    top: 35px;
+    font-weight: bold;
+    color: blue;
+}
