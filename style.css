@@ -1,0 +1,58 @@
+
+table {
+    width: 800px;
+    border-spacing: 0; 
+    border: 1px solid black;
+    margin: 50px;
+    margin-left: 15px;
+}
+
+td {
+    text-align: center;
+    background-color: rgb(141, 141, 247);
+    border-right: 1px solid black;
+    padding: 10px;
+}
+
+a {
+    color: black;
+}
+
+
+.claro {
+    background-color: rgb(190, 227, 248);
+}
+
+
+.form {
+    padding: 30px;
+    border-radius: 30px;
+    background-color: rgb(0, 183, 255);
+    border-color: rgb(33, 90, 212);
+    border-style: solid;
+    border-width: 12px;
+    margin: 50px;
+    margin-left: 15px;
+    margin-top: 20px;
+    width: 35%;
+    position: relative; 
+}
+
+input {
+    margin: 10px;
+    width: 250px;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    border: white; 
+    background-color: white;
+    color: rgb(33, 90, 212);
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: absolute; 
+    top: 40px;
+    right: 10%;
+}
